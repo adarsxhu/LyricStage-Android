@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip project
-        run: unzip -o "LyricStage-Android (3).zip"
+        run: unzip -o "LyricStage-Android (4).zip"
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
